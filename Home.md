@@ -1,4 +1,4 @@
-# Setup Guide - Grafana/Prometheus
+# Setup Guide - With Grafana/Prometheus
 
 1. Install Grafana - https://grafana.com/docs/grafana/latest/installation/
 2. Install Prometheus - https://prometheus.io/docs/prometheus/latest/installation/
@@ -10,9 +10,10 @@
 8. Click on the four square boxes icon on the left hand side representing Dashboards. Click Manage and then Import. Paste the JSON found here - https://raw.githubusercontent.com/RamSailopal/yotta-dashboard/main/examples/Yottadb-grafana.json to the json panel. Click Load.
 9. A dashboard will then be created showing Orders, Sets and Gets metrics. To add further metrics, click on the add panel icon, then click the Metrics “drop down” option in the Query section, ensuring that Prometheus is selected as the data source. All the metrics exported from YottaDB should now appear for selection to chart in a panel.
 
-# Additional Setup = Loki/Promtail
+# Additional Setup = With Loki/Promtail
 
-1. Attain the latest copy of Loki - e.g. **curl -O -L "https://github.com/grafana/loki/releases/download/v2.2.1/loki-linux-amd64.zip"**
+1. Attain the latest copy of Loki - e.g. 
+    **curl -O -L "https://github.com/grafana/loki/releases/download/v2.2.1/loki-linux-amd64.zip"**
 2. Unzip the file to attain the executable - **unzip "loki-linux-amd64.zip"**
 3. Give the executable file executable permissions - **chmod a+x "loki-linux-amd64"**
 4. Move the executable file to an executable system path and rename to loki - **mv "loki-linux-amd64" "/usr/local/bin/loki"**
