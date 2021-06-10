@@ -13,7 +13,7 @@
 # Additional Setup = With Loki/Promtail
 
 1. Attain the latest copy of Loki - e.g. 
-    **curl -O -L "https://github.com/grafana/loki/releases/download/v2.2.1/loki-linux-amd64.zip"**
+            curl -O -L "https://github.com/grafana/loki/releases/download/v2.2.1/loki-linux-amd64.zip
 2. Unzip the file to attain the executable - **unzip "loki-linux-amd64.zip"**
 3. Give the executable file executable permissions - **chmod a+x "loki-linux-amd64"**
 4. Move the executable file to an executable system path and rename to loki - **mv "loki-linux-amd64" "/usr/local/bin/loki"**
