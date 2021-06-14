@@ -34,7 +34,7 @@
 
 # Optional Integration with M-Gateway logs
 
-1. Add the promtail-mgsi.yaml contents to /etc/promtail/promtail.yaml - **cat promtail-mgsi.yaml >> /etc/promtail/promtail.yaml
+1. Add the promtail-mgsi.yaml contents to /etc/promtail/promtail.yaml - **cat promtail-mgsi.yaml >> /etc/promtail/promtail.yaml**
 2. Restart the Promtail service - **systemctl restart promtail**
 3. Run install-mgsi.sh to install and run the %zmgsi("log") global export daemon - **./install.mgsi.sh**
 4. Add a new panel to the dashboard with Loki as the Query source and the label as filename=/var/log/mgsi.log
