@@ -30,7 +30,7 @@
 16. Reload the systemd daemon - **systemctl daemon-reload**
 17. Start the Loki service - **systemctl start loki**
 18. Start the Promtail service - **systemctl start promtail**
-19. Add the JSON from https://raw.githubusercontent.com/RamSailopal/yotta-dashboard/main/examples/Yottadb-graf-loki.json to create a new dashboard (as instructed earlier)
+19. Add the JSON from https://raw.githubusercontent.com/RamSailopal/YottaDB-dashboard/main/examples/Yottadb-graf-loki.yaml to create a new dashboard (as instructed earlier)
 
 # Optional Integration with M-Gateway logs
 
