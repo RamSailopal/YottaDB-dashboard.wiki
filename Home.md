@@ -43,7 +43,7 @@
 
 1. Install the infinity Grafana datasource by accessing the command line of the server running Grafana and executing **grafana-cli plugins install yesoreyeram-infinity-datasource**
 2. On the Grafana GUI, access datasources in the same way as previously covered and add an infinity datasource
-3. Enter the URL of the endpoint as e.g. **http://<<ipaddress of api server>>:<<port of api server>>/routines**
+3. Enter the URL of the endpoint as e.g. **http://<< ipaddress of api server >>:<< port of api server >>/routines**
 4. Click Save and Test
 5. Repeat the process of adding additional Infinity datasources for each for of the endpoints i.e. /globals, /locks etc. 
 6. Import the dashboard https://raw.githubusercontent.com/RamSailopal/YottaDB-dashboard/main/apiserver/apidash.json in the same way as previously covered
